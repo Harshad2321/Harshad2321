@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 38" width="166" height="38" role="img" aria-label="Play Orbit Run">
+  <path fill="#b45234" d="M4 0h158v4h4v30h-4v4H4v-4H0V4h4z"/>
+  <path fill="#ff995c" d="M4 0h158v4h4v27h-4v4H4v-4H0V4h4z"/>
+  <path fill="#17132a" d="M14 10h3v2h4v2h3v2h3v3h-3v2h-3v2h-4v2h-3z"/>
+  <text fill="#17132a" x="36" y="22" font-family="monospace" font-weight="bold" font-size="14">Play Orbit Run</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 38" width="148" height="38" role="img" aria-label="Watch the 21 second demo">
+  <path fill="#524b76" d="M4 0h140v4h4v30h-4v4H4v-4H0V4h4z"/>
+  <path fill="#1b1b39" d="M5 1h138v4h4v26h-4v4H5v-4H1V5h4z"/>
+  <path fill="#ffc58c" d="M13 11h13v3h2v-2h2v-1h2v14h-2v-1h-2v-2h-2v3H13z"/>
+  <text fill="#fff1d0" x="40" y="22" font-family="monospace" font-weight="bold" font-size="14">Watch · 21s</text>
+</svg>
