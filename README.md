@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm **Harshad**. I like figuring out how a machine goes from *“I saw something”* to *“I know what to do next.”* That question keeps pulling me from data and machine learning into robotics, electronics and security.
+I'm **[Harshad](https://myself-gules-psi.vercel.app/)**. I like figuring out how a machine goes from *“I saw something”* to *“I know what to do next.”* That question keeps pulling me from data and machine learning into robotics, electronics and security.
 
 I enjoy debugging even more than coding. It's a puzzle, and my favorite clue is the smallest input that breaks something.
 
@@ -142,7 +142,7 @@ Got a hackathon team, a robotics build or an open-source research idea? I'd love
 <!-- Shields.io badges. The last hex value in the path sets the background. Change logoColor for each accent.
      LinkedIn uses a local Shields badge with an added monogram. Replace the Discord link with /users/NUMERIC_ID when available. -->
 <p align="center">
-  <a href="https://harshad2321.github.io/Myself/"><img src="https://img.shields.io/badge/Portfolio-11152D?style=for-the-badge&logo=githubpages&logoColor=28D8EF" alt="Portfolio"></a>
+  <a href="https://myself-gules-psi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-11152D?style=for-the-badge&logo=vercel&logoColor=28D8EF" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/harshad-agrawal-486964322/"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
   <a href="mailto:harshad.agrawal2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-11152D?style=for-the-badge&logo=gmail&logoColor=FD79B5" alt="Gmail"></a>
   <a href="https://discord.com/channels/@me"><img src="https://img.shields.io/badge/tedx__2321-11152D?style=for-the-badge&logo=discord&logoColor=28D8EF" alt="Discord · tedx_2321"></a>
