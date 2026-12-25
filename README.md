@@ -79,16 +79,16 @@ With bounds checks on, the old code failed on the first RGB run. After the fix, 
 
 ## <img src="./assets/star.svg" width="22" alt=""> Featured projects
 
-| Domain | Project | What it does |
-| :--- | :--- | :--- |
-| AI/ML | [Exoplanet Classifier](https://github.com/Harshad2321/Exoplanet-Classifier-NASA-KOI-K2-TESS-) | Uses tree ensembles to classify observations from NASA's Kepler, K2 and TESS missions. |
-| AI/ML | [NanoGPT](https://github.com/Harshad2321/NanoGPT) | A small PyTorch transformer learns to generate Shakespeare one character at a time. |
-| Data analysis | [ExperimentIQ](https://github.com/Harshad2321/ExperimentIQ) | Checks A/B test reliability and estimates which customer groups benefited from a campaign. |
+| Project | What it does |
+| :--- | :--- |
+| [Exoplanet Classifier](https://github.com/Harshad2321/Exoplanet-Classifier-NASA-KOI-K2-TESS-)<br><sub>AI/ML</sub> | Classifies NASA planet candidates with Random Forest and Extra Trees. |
+| [NanoGPT](https://github.com/Harshad2321/NanoGPT)<br><sub>AI/ML</sub> | Generates Shakespeare one character at a time with a tiny PyTorch transformer. |
+| [ExperimentIQ](https://github.com/Harshad2321/ExperimentIQ)<br><sub>Data analysis</sub> | Checks A/B test reliability and estimates the effect on each customer group. |
 <!-- To add a project, copy a row above this comment and replace the placeholders.
-| AI/ML | [REPO_NAME](https://github.com/Harshad2321/REPO_NAME) | [REPO_DESCRIPTION] · [TECH_USED] |
-| Cybersecurity | [REPO_NAME](https://github.com/Harshad2321/REPO_NAME) | [REPO_DESCRIPTION] · [TECH_USED] |
-| Data analysis | [REPO_NAME](https://github.com/Harshad2321/REPO_NAME) | [REPO_DESCRIPTION] · [TECH_USED] |
-| Robotics / Mechatronics | [REPO_NAME](https://github.com/Harshad2321/REPO_NAME) | [REPO_DESCRIPTION] · [TECH_USED] |
+| [REPO_NAME](https://github.com/Harshad2321/REPO_NAME)<br><sub>AI/ML</sub> | [REPO_DESCRIPTION] · [TECH_USED] |
+| [REPO_NAME](https://github.com/Harshad2321/REPO_NAME)<br><sub>Cybersecurity</sub> | [REPO_DESCRIPTION] · [TECH_USED] |
+| [REPO_NAME](https://github.com/Harshad2321/REPO_NAME)<br><sub>Data analysis</sub> | [REPO_DESCRIPTION] · [TECH_USED] |
+| [REPO_NAME](https://github.com/Harshad2321/REPO_NAME)<br><sub>Robotics / Mechatronics</sub> | [REPO_DESCRIPTION] · [TECH_USED] |
 -->
 
 ---
@@ -124,7 +124,10 @@ With bounds checks on, the old code failed on the first RGB run. After the fix, 
 
 <!-- Trophy renderer compatible with github-profile-trophy. Change theme, column and row to adjust the display. -->
 <p align="center">
-  <img width="700" src="https://github-trophies.vercel.app/?username=Harshad2321&theme=tokyonight&column=6&row=1&margin-w=8&margin-h=8&no-frame=true" alt="GitHub profile trophies for Harshad2321">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://github-trophies.vercel.app/?username=Harshad2321&theme=tokyonight&column=3&row=2&margin-w=8&margin-h=8&no-frame=true">
+    <img width="700" src="https://github-trophies.vercel.app/?username=Harshad2321&theme=tokyonight&column=6&row=1&margin-w=8&margin-h=8&no-frame=true" alt="GitHub profile trophies for Harshad2321">
+  </picture>
 </p>
 
 <!-- The existing snake workflow publishes this file to the output branch. Edit its palette in .github/workflows/snake.yml. -->
