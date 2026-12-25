@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0b0e21" />
+    <meta
+      name="description"
+      content="A tiny pixel art arcade game by Harshad Agrawal. Follow the stars over a distant planet."
+    />
+    <title>Orbit Run · Harshad Agrawal</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="scene.js"></script>
+    <script defer src="flight.js"></script>
+    <script defer src="controls.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>
+          <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+            <path
+              fill="#ff9258"
+              d="M13 0h4v7h3v3h3v3h7v4h-7v3h-3v3h-3v7h-4v-7h-3v-3H7v-3H0v-4h7v-3h3V7h3Z"
+            />
+            <path fill="#fff1d0" d="M13 9h4v4h4v4h-4v4h-4v-4H9v-4h4Z" /></svg
+          >Orbit Run
+        </h1>
+        <a href="https://github.com/Harshad2321">@Harshad2321 ↗</a>
+      </header>
+      <section aria-label="Orbit Run arcade">
+        <div class="screen">
+          <canvas
+            width="480"
+            height="164"
+            tabindex="0"
+            aria-label="Orbit Run. Steer up and down to collect stars and dodge rocks."
+            aria-describedby="tips"
+          ></canvas>
+          <div id="veil" hidden><b id="result"></b><span id="stats"></span></div>
+          <video
+            id="movie"
+            width="1920"
+            height="656"
+            src="orbit-run.mp4"
+            preload="none"
+            playsinline
+            controls
+            hidden
+            poster="still.png"
+          ></video>
+        </div>
+        <div class="bar">
+          <button id="action">Start flight</button>
+          <button id="watch">Watch demo</button>
+          <span class="best">Best <strong id="record">0</strong> ✦</span>
+        </div>
+      </section>
+      <div id="tips">
+        <h2>Collect stars. Dodge rocks.</h2>
+        <p>
+          Drag a finger, move your mouse or use <kbd>↑</kbd> <kbd>↓</kbd> to steer. Press
+          <kbd>Space</kbd> to start or pause.
+        </p>
+        <p>The sky changes every ten stars. How far can you fly?</p>
+      </div>
+      <div role="status" class="sr" id="announce"></div>
+      <footer>
+        <span>Made by <a href="https://harshad2321.github.io/Myself/">Harshad Agrawal</a></span>
+        <a href="https://github.com/Harshad2321/Harshad2321/tree/main/docs">View source ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

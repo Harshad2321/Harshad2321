@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --paper: #fff1d0;
+  --ember: #ff985b;
+  --muted: #b1b6d5;
+}
+body {
+  margin: 0;
+  padding: clamp(16px, 4vw, 56px) 0;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+  color: var(--paper);
+  background:
+    radial-gradient(ellipse at 81% 12%, #28234b 0%, transparent 57%),
+    linear-gradient(165deg, #10132c, #080a18 85%);
+}
+main {
+  width: min(1100px, 92%);
+}
+header,
+.bar,
+footer,
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+header,
+footer {
+  justify-content: space-between;
+}
+header {
+  margin: 0 0 22px;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1,
+h2 {
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+h1 {
+  font-size: clamp(23px, 3vw, 34px);
+  font-weight: 830;
+  gap: 10px;
+}
+a,
+.best,
+button,
+footer,
+kbd {
+  font:
+    600 14px/1.4 "SFMono-Regular",
+    Consolas,
+    monospace;
+}
+a {
+  color: var(--muted);
+  text-underline-offset: 5px;
+  text-decoration-color: #61658c;
+}
+a:hover {
+  color: var(--ember);
+}
+section {
+  background: #151832;
+  border: 1px solid #404469;
+  box-shadow: 0 16px 42px #04051155;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.screen {
+  position: relative;
+  background: #0b1026;
+}
+canvas,
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 480/164;
+  image-rendering: pixelated;
+}
+canvas {
+  touch-action: pan-y;
+}
+canvas.active {
+  cursor: crosshair;
+  touch-action: none;
+}
+canvas:focus-visible {
+  outline: 2px solid var(--ember);
+  outline-offset: -2px;
+}
+video {
+  position: absolute;
+  inset: 0;
+}
+[hidden] {
+  display: none !important;
+}
+#veil {
+  position: absolute;
+  inset: 0;
+  background: #090c21bc;
+  display: grid;
+  place-content: center;
+  gap: 5px;
+  text-align: center;
+  pointer-events: none;
+}
+#result {
+  font-size: clamp(22px, 4vw, 54px);
+  font-weight: 850;
+  letter-spacing: -0.045em;
+}
+#stats {
+  font: bold clamp(12px, 2vw, 18px) monospace;
+  color: #ffd197;
+}
+.bar {
+  padding: 16px 20px;
+  gap: 12px;
+  border-top: 1px solid #31335b;
+}
+button {
+  cursor: pointer;
+  background: #202340;
+  padding: 12px 19px;
+  border: 1px solid #424567;
+  border-radius: 7px;
+  color: var(--paper);
+}
+button:hover {
+  filter: brightness(1.15);
+}
+button:active {
+  transform: translateY(1px);
+}
+#action {
+  background: var(--ember);
+  color: #17132a;
+  border-color: #ffb576;
+  min-width: 148px;
+  box-shadow: 0 3px #a84d39;
+}
+.best {
+  color: var(--ember);
+  margin-left: auto;
+  white-space: nowrap;
+}
+.best strong {
+  color: var(--paper);
+  font-size: 21px;
+}
+#tips {
+  margin: 30px 0;
+}
+h2 {
+  font-size: clamp(21px, 2.4vw, 29px);
+  margin-bottom: 12px;
+}
+p {
+  color: var(--muted);
+  margin-top: 5px;
+}
+kbd {
+  padding: 1px 6px;
+  background: #242746;
+  border: 1px solid #43476c;
+  border-radius: 4px;
+  color: var(--paper);
+}
+footer {
+  color: #969cc4;
+  padding: 18px 0 0;
+  border-top: 1px solid #2b2f50;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (max-width: 620px) {
+  body {
+    align-items: flex-start;
+    padding-top: 28px;
+  }
+  header {
+    gap: 5px;
+    margin-bottom: 15px;
+  }
+  h1 svg {
+    width: 21px;
+    height: 21px;
+  }
+  .bar {
+    padding: 13px 9px;
+    gap: 7px;
+  }
+  button,
+  footer,
+  a,
+  .best {
+    font-size: 12px;
+  }
+  button {
+    padding: 12px 8px;
+  }
+  #action {
+    min-width: 0;
+  }
+  .best strong {
+    font-size: 16px;
+  }
+  p {
+    font-size: 14px;
+  }
+  footer {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 360px) {
+  .bar {
+    flex-wrap: wrap;
+  }
+  header a {
+    font-size: 10px;
+  }
+}
+@media (orientation: landscape) and (max-height: 530px) {
+  body {
+    padding: 5px 0;
+    align-items: flex-start;
+  }
+  main {
+    width: min(92%, calc((100svh - 80px) * 2.92));
+  }
+  header {
+    display: none;
+  }
+  .bar {
+    padding: 7px 12px;
+  }
+  button {
+    padding: 8px 16px;
+  }
+}
